@@ -60,7 +60,7 @@ src/main/java/com/example/OnlineJobPortal/
 ### 1. Clone the repository
 
 ```bash
-git clone <your-repo-url>
+git clone [<your-repo-url>](https://github.com/shafin-10/OnlineJobPortal---api.git)
 cd OnlineJobPortal-Backend
 ```
 
